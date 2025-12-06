@@ -1,6 +1,6 @@
 {
   "tasks": {
-    "dev": "deno run --watch main.ts"
+    "dev": "deno run --env-file --watch main.ts"
   },
   "imports": {
     "@langchain/core": "npm:@langchain/core@^1.1.4",
