@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "dev": "deno run --watch main.ts"
+  },
+  "imports": {
+    "@langchain/core": "npm:@langchain/core@^1.1.4",
+    "@langchain/google-genai": "npm:@langchain/google-genai@^2.0.4",
+    "@langchain/langgraph": "npm:@langchain/langgraph@^1.0.4",
+    "@std/assert": "jsr:@std/assert@1",
+    "zod": "npm:zod@^4.1.13"
+  }
+}
